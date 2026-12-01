@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="shiyan/shiyan.vcxproj" Id="4dc8f8ae-f4f2-4395-a06f-4a362aba9d12" />
+</Solution>
